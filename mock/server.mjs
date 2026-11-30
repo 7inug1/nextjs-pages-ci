@@ -23,6 +23,7 @@ export function createMockServer() {
     res.writeHead(200, {
       "content-type": "application/json",
       "cache-control": "no-store", // 매번 새로 받아야 지연이 측정에 반영된다
+      "access-control-allow-origin": "*", // 과제 2 대조군: 브라우저가 3000번 페이지에서 직접 부를 수 있게
     });
     res.end(JSON.stringify({ name: url.searchParams.get("name") ?? "data", delay }));
   });

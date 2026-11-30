@@ -36,6 +36,11 @@ describe("mock 서버", () => {
     expect((await fetch(`${base}/data?delay=-1`)).status).toBe(400);
   });
 
+  it("브라우저가 다른 주소(Next.js 페이지)에서 직접 불러도 읽을 수 있게 CORS를 허용한다", async () => {
+    const res = await fetch(`${base}/data?name=a`, { headers: { origin: "http://localhost:3000" } });
+    expect(res.headers.get("access-control-allow-origin")).toBe("*");
+  });
+
   it("/data 말고 다른 주소는 404", async () => {
     expect((await fetch(`${base}/nope`)).status).toBe(404);
   });
