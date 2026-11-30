@@ -85,4 +85,5 @@
 - 바꾼 것: 서버 측정 함수 `lib/measure.ts`(`server-only`), 과제 1 실험 페이지 `app/task1/`(지연, 순차, 병렬, allSettled, Preload와 비교군, React cache, TTFB 표시 칸), 과제 2 실험 페이지 `app/task2/`(기준, loading.tsx, Suspense, Promise와 use, 브라우저 fetch 대조군, 좋아요와 정렬 예시), 대조군을 위해 mock 서버에 CORS 헤더 추가.
 - 완료 조건: 실험마다 `next build` 후 `next start`에서 워밍업 3회 뒤 20회, p50과 p75. 테스트 통과.
 - 확인 방법: 측정 함수, TTFB 표시 칸, 좋아요와 정렬 예시, mock CORS는 테스트를 먼저 쓰고 실패를 확인한 뒤 구현. 측정은 브라우저(Navigation Timing), 서버 측정 함수 로그, curl 세 곳.
-- 아직 안 한 것: 과제 1 STEP 5의 의존 관계 실험. `app/page.tsx`의 과제 2 실험 주석 정리(첫 화면 테스트 1개 실패 중).
+- 아직 안 한 것: 과제 1 STEP 5의 의존 관계 실험.
+- 정리: 첫 화면(`app/page.tsx`)에 쌓였던 과제 2 실험 코드는 `app/task2/`로 옮기고 원래대로 되돌렸다.
