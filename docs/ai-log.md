@@ -78,3 +78,11 @@
 - 이유: 실제 HTTP 왕복이 일어나 외부 API 호출과 비슷하고, 지연을 만드는 쪽이 Next.js 서버(측정 대상) 밖에 있어 측정값에 섞이지 않는다. 같은 앱의 Route Handler를 다시 부르는 방식은 피했다.
 - 완료 조건: 테스트 4개(지연, 지연 없음, 잘못된 delay는 400, 다른 주소는 404) 통과, 직접 실행해 500ms 지연 확인.
 - 확인 방법: 테스트를 먼저 쓰고 실패(모듈 없음)를 확인한 뒤 구현. `npm run mock` 후 curl로 TTFB 약 0.51초 확인.
+
+## 단계 9. TTFB 측정과 개선 실험 (과제 1, 과제 2)
+
+- 목표: 외부 자원 지연이 TTFB를 얼마나 늘리는지 재고(과제 1), 데이터를 기다리지 않고 화면을 먼저 보내는 방법을 비교한다(과제 2).
+- 바꾼 것: 서버 측정 함수 `lib/measure.ts`(`server-only`), 과제 1 실험 페이지 `app/task1/`(지연, 순차, 병렬, allSettled, Preload와 비교군, React cache, TTFB 표시 칸), 과제 2 실험 페이지 `app/task2/`(기준, loading.tsx, Suspense, Promise와 use, 브라우저 fetch 대조군, 좋아요와 정렬 예시), 대조군을 위해 mock 서버에 CORS 헤더 추가.
+- 완료 조건: 실험마다 `next build` 후 `next start`에서 워밍업 3회 뒤 20회, p50과 p75. 테스트 통과.
+- 확인 방법: 측정 함수, TTFB 표시 칸, 좋아요와 정렬 예시, mock CORS는 테스트를 먼저 쓰고 실패를 확인한 뒤 구현. 측정은 브라우저(Navigation Timing), 서버 측정 함수 로그, curl 세 곳.
+- 아직 안 한 것: 과제 1 STEP 5의 의존 관계 실험. `app/page.tsx`의 과제 2 실험 주석 정리(첫 화면 테스트 1개 실패 중).

@@ -10,3 +10,13 @@
 7. 끝났다고 말하기 전에 테스트와 실제 실행으로 확인하고, 하지 않은 확인은 밝힌다.
 8. AI에게 맡긴 작업은 목표, 완료 조건, 확인 방법을 docs/ai-log.md에 남긴다.
 9. 워크플로(YAML)의 모든 줄은 "왜 있는지" 직접 설명할 수 있어야 한다.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
