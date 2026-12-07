@@ -1,0 +1,426 @@
+{
+  "url": "http://localhost:3001/form/task1/before",
+  "input": "react-form-perf-test",
+  "consoleLog": [
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 11.899999856948853"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 22.699999809265137"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 15.799999952316284"
+    ],
+    [
+      "renderCount",
+      2
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 20.799999952316284"
+    ],
+    [
+      "renderCount",
+      2
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 4.799999952316284"
+    ],
+    [
+      "renderCount",
+      3
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 7.599999904632568"
+    ],
+    [
+      "renderCount",
+      3
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 4"
+    ],
+    [
+      "renderCount",
+      4
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 7.900000095367432"
+    ],
+    [
+      "renderCount",
+      4
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 4"
+    ],
+    [
+      "renderCount",
+      5
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 6.6000001430511475"
+    ],
+    [
+      "renderCount",
+      5
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.8999998569488525"
+    ],
+    [
+      "renderCount",
+      6
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 7.699999809265137"
+    ],
+    [
+      "renderCount",
+      6
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 4.200000047683716"
+    ],
+    [
+      "renderCount",
+      7
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 6.5"
+    ],
+    [
+      "renderCount",
+      7
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.200000047683716"
+    ],
+    [
+      "renderCount",
+      8
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.900000095367432"
+    ],
+    [
+      "renderCount",
+      8
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.9000000953674316"
+    ],
+    [
+      "renderCount",
+      9
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.799999952316284"
+    ],
+    [
+      "renderCount",
+      9
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.5999999046325684"
+    ],
+    [
+      "renderCount",
+      10
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.299999952316284"
+    ],
+    [
+      "renderCount",
+      10
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.5"
+    ],
+    [
+      "renderCount",
+      11
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 4.799999952316284"
+    ],
+    [
+      "renderCount",
+      11
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.799999952316284"
+    ],
+    [
+      "renderCount",
+      12
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.700000047683716"
+    ],
+    [
+      "renderCount",
+      12
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.0999999046325684"
+    ],
+    [
+      "renderCount",
+      13
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.099999904632568"
+    ],
+    [
+      "renderCount",
+      13
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.5"
+    ],
+    [
+      "renderCount",
+      14
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 4.8999998569488525"
+    ],
+    [
+      "renderCount",
+      14
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.8999998569488525"
+    ],
+    [
+      "renderCount",
+      15
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.299999952316284"
+    ],
+    [
+      "renderCount",
+      15
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.8999998569488525"
+    ],
+    [
+      "renderCount",
+      16
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.799999952316284"
+    ],
+    [
+      "renderCount",
+      16
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.3000001907348633"
+    ],
+    [
+      "renderCount",
+      17
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 4.8999998569488525"
+    ],
+    [
+      "renderCount",
+      17
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.5"
+    ],
+    [
+      "renderCount",
+      18
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.299999952316284"
+    ],
+    [
+      "renderCount",
+      18
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.299999952316284"
+    ],
+    [
+      "renderCount",
+      19
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.200000047683716"
+    ],
+    [
+      "renderCount",
+      19
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.799999952316284"
+    ],
+    [
+      "renderCount",
+      20
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.5"
+    ],
+    [
+      "renderCount",
+      20
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 3.5999999046325684"
+    ],
+    [
+      "renderCount",
+      21
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 5.099999904632568"
+    ],
+    [
+      "renderCount",
+      21
+    ]
+  ]
+}

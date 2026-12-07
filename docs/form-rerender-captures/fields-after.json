@@ -1,0 +1,906 @@
+{
+  "url": "http://localhost:3001/form/task2/after",
+  "input": "react-form-perf-test",
+  "consoleLog": [
+    [
+      "name: NameInput"
+    ],
+    [
+      "time difference: 152.89999985694885"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "NameInput",
+      2.8999998569488525
+    ],
+    [
+      "name: NicknameInput"
+    ],
+    [
+      "time difference: 156.29999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "NicknameInput",
+      2.1000001430511475
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 156.40000009536743"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "EmailInput",
+      2.5
+    ],
+    [
+      "name: PhoneInput"
+    ],
+    [
+      "time difference: 160.20000004768372"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "PhoneInput",
+      2.4000000953674316
+    ],
+    [
+      "name: CompanyInput"
+    ],
+    [
+      "time difference: 159.30000019073486"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "CompanyInput",
+      2.700000047683716
+    ],
+    [
+      "name: JobTitleInput"
+    ],
+    [
+      "time difference: 158.5"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "JobTitleInput",
+      2.5
+    ],
+    [
+      "name: AddressInput"
+    ],
+    [
+      "time difference: 157.09999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "AddressInput",
+      2.299999952316284
+    ],
+    [
+      "name: AddressDetailInput"
+    ],
+    [
+      "time difference: 156.59999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "AddressDetailInput",
+      2.200000047683716
+    ],
+    [
+      "name: PostalCodeInput"
+    ],
+    [
+      "time difference: 156.39999985694885"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "PostalCodeInput",
+      2
+    ],
+    [
+      "name: WebsiteInput"
+    ],
+    [
+      "time difference: 156"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "WebsiteInput",
+      2.700000047683716
+    ],
+    [
+      "name: GithubInput"
+    ],
+    [
+      "time difference: 154.09999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "GithubInput",
+      2.0999999046325684
+    ],
+    [
+      "name: BirthdateInput"
+    ],
+    [
+      "time difference: 154.20000004768372"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "BirthdateInput",
+      2
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 153.79999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.299999952316284
+    ],
+    [
+      "name: CareerTextarea"
+    ],
+    [
+      "time difference: 151.70000004768372"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "CareerTextarea",
+      2.9000000953674316
+    ],
+    [
+      "name: MotivationTextarea"
+    ],
+    [
+      "time difference: 150.59999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "MotivationTextarea",
+      2.200000047683716
+    ],
+    [
+      "name: RequestTextarea"
+    ],
+    [
+      "time difference: 150.39999985694885"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "RequestTextarea",
+      2.3999998569488525
+    ],
+    [
+      "name: PlanRadio"
+    ],
+    [
+      "time difference: 149.20000004768372"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "PlanRadio",
+      3.3999998569488525
+    ],
+    [
+      "name: ContactRadio"
+    ],
+    [
+      "time difference: 147.60000014305115"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "ContactRadio",
+      2.200000047683716
+    ],
+    [
+      "name: CareerRadio"
+    ],
+    [
+      "time difference: 147"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "CareerRadio",
+      2.700000047683716
+    ],
+    [
+      "name: WorkRadio"
+    ],
+    [
+      "time difference: 145"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "WorkRadio",
+      3.5
+    ],
+    [
+      "name: BillingRadio"
+    ],
+    [
+      "time difference: 143.29999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "BillingRadio",
+      2.5
+    ],
+    [
+      "name: NoticeRadio"
+    ],
+    [
+      "time difference: 141.79999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "NoticeRadio",
+      2.6000001430511475
+    ],
+    [
+      "name: ReactCheckbox"
+    ],
+    [
+      "time difference: 140.29999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "ReactCheckbox",
+      2.4000000953674316
+    ],
+    [
+      "name: TypeScriptCheckbox"
+    ],
+    [
+      "time difference: 139"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "TypeScriptCheckbox",
+      2.5999999046325684
+    ],
+    [
+      "name: NextCheckbox"
+    ],
+    [
+      "time difference: 138.20000004768372"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "NextCheckbox",
+      2.0999999046325684
+    ],
+    [
+      "name: VueCheckbox"
+    ],
+    [
+      "time difference: 138.5"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "VueCheckbox",
+      2.1000001430511475
+    ],
+    [
+      "name: NodeCheckbox"
+    ],
+    [
+      "time difference: 138.19999980926514"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "NodeCheckbox",
+      2.1999998092651367
+    ],
+    [
+      "name: CssCheckbox"
+    ],
+    [
+      "time difference: 138.39999985694885"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "CssCheckbox",
+      2.3999998569488525
+    ],
+    [
+      "name: TestingCheckbox"
+    ],
+    [
+      "time difference: 136.90000009536743"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "TestingCheckbox",
+      2.200000047683716
+    ],
+    [
+      "name: AccessibilityCheckbox"
+    ],
+    [
+      "time difference: 137.10000014305115"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "AccessibilityCheckbox",
+      2
+    ],
+    [
+      "name: TermsCheckbox"
+    ],
+    [
+      "time difference: 136.69999980926514"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "TermsCheckbox",
+      2
+    ],
+    [
+      "name: PrivacyCheckbox"
+    ],
+    [
+      "time difference: 137.09999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "PrivacyCheckbox",
+      2
+    ],
+    [
+      "name: MarketingCheckbox"
+    ],
+    [
+      "time difference: 137.29999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "MarketingCheckbox",
+      29.299999952316284
+    ],
+    [
+      "name: AgeCheckbox"
+    ],
+    [
+      "time difference: 108"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "AgeCheckbox",
+      2
+    ],
+    [
+      "name: RegionSelect"
+    ],
+    [
+      "time difference: 108"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "RegionSelect",
+      3.200000047683716
+    ],
+    [
+      "name: RoleSelect"
+    ],
+    [
+      "time difference: 105.59999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "RoleSelect",
+      2.8999998569488525
+    ],
+    [
+      "name: ExperienceSelect"
+    ],
+    [
+      "time difference: 104.5"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "ExperienceSelect",
+      3.299999952316284
+    ],
+    [
+      "name: EducationSelect"
+    ],
+    [
+      "time difference: 103.29999995231628"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "EducationSelect",
+      2.6999998092651367
+    ],
+    [
+      "name: SalarySelect"
+    ],
+    [
+      "time difference: 104.39999985694885"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "SalarySelect",
+      2.200000047683716
+    ],
+    [
+      "name: LanguageSelect"
+    ],
+    [
+      "time difference: 104.5"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "field render ms",
+      "LanguageSelect",
+      2.8000001907348633
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 13.200000047683716"
+    ],
+    [
+      "renderCount",
+      2
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.4000000953674316
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 11.799999952316284"
+    ],
+    [
+      "renderCount",
+      3
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.0999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 11.5"
+    ],
+    [
+      "renderCount",
+      4
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 10.799999952316284"
+    ],
+    [
+      "renderCount",
+      5
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.1000001430511475
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 7.400000095367432"
+    ],
+    [
+      "renderCount",
+      6
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.4000000953674316
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.6000001430511475"
+    ],
+    [
+      "renderCount",
+      7
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.5
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.5"
+    ],
+    [
+      "renderCount",
+      8
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.299999952316284
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.3999998569488525"
+    ],
+    [
+      "renderCount",
+      9
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.1999998092651367
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.700000047683716"
+    ],
+    [
+      "renderCount",
+      10
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.5
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 7.6000001430511475"
+    ],
+    [
+      "renderCount",
+      11
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.8000001907348633
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.799999952316284"
+    ],
+    [
+      "renderCount",
+      12
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.5999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 5.900000095367432"
+    ],
+    [
+      "renderCount",
+      13
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.0999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 7.199999809265137"
+    ],
+    [
+      "renderCount",
+      14
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.0999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.799999952316284"
+    ],
+    [
+      "renderCount",
+      15
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.3999998569488525"
+    ],
+    [
+      "renderCount",
+      16
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.0999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.3999998569488525"
+    ],
+    [
+      "renderCount",
+      17
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.299999952316284
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.299999952316284"
+    ],
+    [
+      "renderCount",
+      18
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.0999999046325684
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 7.1000001430511475"
+    ],
+    [
+      "renderCount",
+      19
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.5
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.700000047683716"
+    ],
+    [
+      "renderCount",
+      20
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.3000001907348633
+    ],
+    [
+      "name: BioTextarea"
+    ],
+    [
+      "time difference: 6.8999998569488525"
+    ],
+    [
+      "renderCount",
+      21
+    ],
+    [
+      "field render ms",
+      "BioTextarea",
+      2.3999998569488525
+    ]
+  ]
+}

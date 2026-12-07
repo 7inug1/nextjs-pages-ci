@@ -1,0 +1,226 @@
+{
+  "url": "http://localhost:3001/form/task1/after",
+  "input": "react-form-perf-test",
+  "consoleLog": [
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 14.399999856948853"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "name: SlowHelp"
+    ],
+    [
+      "time difference: 24.09999990463257"
+    ],
+    [
+      "renderCount",
+      1
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 11.299999952316284"
+    ],
+    [
+      "renderCount",
+      2
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.5"
+    ],
+    [
+      "renderCount",
+      3
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.7999999523162842"
+    ],
+    [
+      "renderCount",
+      4
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.5"
+    ],
+    [
+      "renderCount",
+      5
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.2000000476837158"
+    ],
+    [
+      "renderCount",
+      6
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.0999999046325684"
+    ],
+    [
+      "renderCount",
+      7
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.4000000953674316"
+    ],
+    [
+      "renderCount",
+      8
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.2000000476837158"
+    ],
+    [
+      "renderCount",
+      9
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.4000000953674316"
+    ],
+    [
+      "renderCount",
+      10
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1"
+    ],
+    [
+      "renderCount",
+      11
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.7000000476837158"
+    ],
+    [
+      "renderCount",
+      12
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.1000001430511475"
+    ],
+    [
+      "renderCount",
+      13
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.1000001430511475"
+    ],
+    [
+      "renderCount",
+      14
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.9000000953674316"
+    ],
+    [
+      "renderCount",
+      15
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.5"
+    ],
+    [
+      "renderCount",
+      16
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.9000000953674316"
+    ],
+    [
+      "renderCount",
+      17
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1"
+    ],
+    [
+      "renderCount",
+      18
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.7999999523162842"
+    ],
+    [
+      "renderCount",
+      19
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 1.3999998569488525"
+    ],
+    [
+      "renderCount",
+      20
+    ],
+    [
+      "name: EmailInput"
+    ],
+    [
+      "time difference: 0.9000000953674316"
+    ],
+    [
+      "renderCount",
+      21
+    ]
+  ]
+}
