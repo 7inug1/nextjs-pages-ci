@@ -1,0 +1,64 @@
+/* 첫 화면 전용. 다른 실험 페이지는 globals.css의 좁은 본문을 그대로 쓴다 */
+.page {
+  --ink: #1b2130;
+  --muted: #5b6476;
+  --line: #d9dde5;
+  --soft: #f6f7fa;
+  --accent: #2f5fd0;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 3.5rem 1rem 5rem;
+  color: var(--ink);
+  line-height: 1.6;
+}
+.eyebrow { margin: 0; font-size: 0.8rem; letter-spacing: 0.06em; color: var(--accent); font-weight: 600; }
+.title { margin: 0.3rem 0 0.5rem; font-size: 2.2rem; line-height: 1.25; }
+.lead { margin: 0; color: var(--muted); max-width: 42rem; }
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 2rem 0 0; }
+.kpi { border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; color: inherit; text-decoration: none; }
+.kpi:hover, .kpi:focus-visible { border-color: var(--accent); outline: none; }
+.kpi strong { display: block; font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.kpi span { font-size: 0.85rem; color: var(--muted); }
+.group { margin-top: 3rem; }
+.groupHead { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 0.4rem; font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+.groupHead::after { content: ""; flex: 1; border-top: 1px solid #c9d3ea; }
+.groupTitle { margin: 0 0 1rem; font-size: 1.35rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: inherit; text-decoration: none; }
+.card:hover, .card:focus-visible { border-color: var(--accent); outline: none; }
+.cardName { font-weight: 700; }
+.cardDesc { font-size: 0.9rem; color: var(--muted); flex: 1; }
+.metric { font-variant-numeric: tabular-nums; font-weight: 700; }
+.metric small { font-weight: 400; color: var(--muted); margin-left: 0.3rem; }
+.path { font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem; color: var(--accent); }
+.note { margin-top: 3rem; padding: 1rem 1.1rem; background: var(--soft); border-radius: 10px; font-size: 0.9rem; color: var(--muted); }
+.note a { color: inherit; }
+@media (max-width: 40rem) { .kpis { grid-template-columns: minmax(0, 1fr); } .title { font-size: 1.8rem; } }
+.toc { margin-top: 2rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.tocTitle { margin: 0 0 0.4rem; font-weight: 700; }
+.toc ol { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.3rem; }
+.toc a { color: var(--ink); font-weight: 600; text-decoration: none; margin-right: 0.6rem; }
+.toc a:hover, .toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+.toc span { color: var(--muted); font-size: 0.9rem; }
+.group { scroll-margin-top: 1rem; }
+.facts { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.6rem 1rem; margin: 0; }
+.facts dt { font-size: 0.85rem; color: var(--muted); padding-top: 0.15rem; }
+.facts dd { margin: 0; }
+.facts ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+.facts code, .pending code { font-family: ui-monospace, Menlo, monospace; font-size: 0.85em; background: var(--soft); padding: 0.05rem 0.3rem; border-radius: 4px; }
+.links { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0 0; font-size: 0.9rem; }
+.links a { color: var(--accent); }
+.pending { margin: 0; padding: 0.8rem 1rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: 0.9rem; }
+.sub { margin-top: 1.25rem; }
+.subTitle { margin: 0 0 0.75rem; font-size: 1.05rem; }
+@media (max-width: 40rem) { .facts { grid-template-columns: minmax(0, 1fr); } .facts dt { padding-top: 0.6rem; } }
+.twoCol { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; margin-bottom: 1.25rem; }
+@media (max-width: 52rem) { .twoCol { grid-template-columns: minmax(0, 1fr); } }
+.code { margin: 0; min-width: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.code figcaption { padding: 0.5rem 0.9rem; background: var(--soft); border-bottom: 1px solid var(--line); font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem; color: var(--muted); }
+.code pre { margin: 0; padding: 0.9rem; overflow-x: auto; font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem; line-height: 1.55; background: #fbfcfd; }
+.diagram, .chart { margin: 0 0 1.25rem; border: 1px solid var(--line); border-radius: 10px; padding: 0.75rem; background: #fff; }
+.diagram svg { display: block; width: 100%; height: auto; }
+.chart img { display: block; width: 100%; height: auto; }
+.keyword { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; color: var(--accent); }
+.tech { display: block; margin-bottom: 0.35rem; font-size: 0.82rem; color: var(--muted); }

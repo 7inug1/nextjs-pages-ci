@@ -1,0 +1,46 @@
+/* 문서형 페이지 공통. 이력서, 포트폴리오와 같은 재료: 짙은 글자, 강조색 파랑 하나, 파란 레이블과 가는 선 */
+.page {
+  --ink: #1b2130;
+  --muted: #5b6476;
+  --line: #d9dde5;
+  --soft: #f6f7fa;
+  --accent: #2f5fd0;
+  --accent-line: #c9d3ea;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 5rem;
+  color: var(--ink);
+  line-height: 1.7;
+}
+.back { font-size: 0.9rem; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--accent); text-decoration: underline; }
+.label { display: flex; align-items: center; gap: 0.75rem; margin: 1.5rem 0 0.3rem; font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+.label::after { content: ""; flex: 1; border-top: 1px solid var(--accent-line); }
+.title { margin: 0 0 0.75rem; font-size: 2rem; line-height: 1.3; }
+.callout { margin: 1rem 0 0; padding: 0.9rem 1.1rem; background: var(--soft); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+.page h2 { margin: 2.5rem 0 0.6rem; font-size: 1.3rem; }
+.page h3 { margin: 1.5rem 0 0.4rem; font-size: 1.05rem; }
+.page p { margin: 0.5rem 0; }
+.page ul { margin: 0.5rem 0; padding-left: 1.2rem; }
+.page li { margin: 0.25rem 0; }
+.page table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.92rem; }
+.page th, .page td { border: 1px solid var(--line); padding: 0.5rem 0.7rem; text-align: left; vertical-align: top; }
+.page th { background: var(--soft); font-weight: 600; }
+.num { text-align: right !important; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.code { margin: 1rem 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.codeHead { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0.9rem; background: var(--soft); border-bottom: 1px solid var(--line); font-family: ui-monospace, Menlo, monospace; font-size: 0.78rem; color: var(--muted); }
+.codeHead a { color: var(--accent); font-family: system-ui, sans-serif; }
+.code pre { margin: 0; padding: 0.9rem; font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem; line-height: 1.6; background: #fbfcfd; white-space: pre-wrap; word-break: break-word; }
+.toggle { margin: 0.75rem 0; border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 0.9rem; }
+.toggle summary { cursor: pointer; font-weight: 600; }
+.figure { margin: 1rem 0; border: 1px solid var(--line); border-radius: 10px; padding: 0.75rem; background: #fff; }
+.figure svg, .figure img { display: block; width: 100%; height: auto; }
+.figure figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.6rem; margin: 0.75rem 0; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; gap: 0.25rem; height: 100%; box-sizing: border-box; padding: 0.8rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; font-size: 0.92rem; }
+.card:hover, .card:focus-visible { border-color: var(--accent); outline: none; }
+.card b { font-size: 0.95rem; }
+.card span { color: var(--muted); }
+.card code { font-size: 0.78rem; color: var(--accent); }
+.pending { padding: 0.9rem 1.1rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); }
+.page code { font-family: ui-monospace, Menlo, monospace; font-size: 0.86em; }
